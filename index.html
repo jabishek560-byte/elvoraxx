@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ELVORA X  — Creative Visual Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 3D Red Theme Background Canvas -->
+  <canvas id="bg-3d-canvas"></canvas>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand-logo">
+        <span class="logo-dot"></span>
+        ELVORA X <span></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#process">Process</a>
+        <a href="#packages">Packages</a>
+        <a href="#why-us">Why Us</a>
+        <a href="#terms">Terms</a>
+        <a href="#contact" class="nav-cta">Request a Quote</a>
+      </nav>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero-section">
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <div class="badge-pill">
+          <span class="pulse-dot"></span>
+          CREATIVE VISUAL STUDIO • COIMBATORE, TAMIL NADU
+        </div>
+        <h1 class="hero-title">
+          TURNING IDEAS INTO <span class="gradient-text">CINEMATIC REALITY.</span>
+        </h1>
+        <p class="hero-subtitle">
+          ELVORA X is a creative visual studio built around imagination, creativity and storytelling. We transform business stories into visually engaging content that captures attention and creates meaningful connections.
+        </p>
+        <div class="hero-actions">
+          <a href="#packages" class="btn btn-primary">Explore Packages</a>
+          <a href="#contact" class="btn btn-glass">Request a Quote</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-num">06</span>
+            <span class="stat-label">Core Visual Services</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">06</span>
+            <span class="stat-label">Step Production Flow</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">End-to-End Execution</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Showreel / Featured Photo Frame -->
+      <div class="hero-visual reveal">
+        <div class="hero-3d-frame tilt-card">
+          <!-- Replace src with your Hero Banner / Showreel Thumbnail Photo -->
+          <img
+            
+            alt="ELVORA HOUSE Showreel"
+            class="frame-bg-photo"
+            onerror="this.style.display='none'"
+          />
+        <img src="C:\Users\bablo\OneDrive\Documents\mellow\OneDrive\Pictures\poster\gym\raj\WhatsApp Image 2026-12-07 at 12.34.47 PM.jpeg" alt="ELVORA HOUSE Showreel" class="frame-bg-photo" onerror="this.style.display='none'" />
+          <div class="frame-overlay"></div>
+      
+          <div class="frame-content">
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Meet Elvora House (About, Founder Photo, Vision, Mission) -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">01 • ABOUT THE STUDIO</span>
+        <h2 class="section-title">MEET ELVORA X .</h2>
+        <p class="section-lead">
+          ELVORA X is a creative visual studio built around imagination, creativity and storytelling. We believe every business has a story worth telling. Our goal is to turn those stories into visually engaging content that captures attention and creates meaningful connections.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <!-- Founder Card with Photo Slot -->
+        <div class="glass-card founder-card tilt-card reveal">
+          <div class="founder-top">
+           
+              <!-- Replace src with Raja Yaswanth's Photo URL or file path -->
+              <img
+      
+                alt="Raja Yaswanth - Founder & Creative Director"
+                class="founder-photo"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              <div class="photo-fallback" style="display: flex;">
+                
+                
+              </div>
+            </div>
+
+            <div>
+              <div class="founder-badge">FOUNDER &amp; CREATIVE DIRECTOR</div>
+              <h3 class="founder-name">Raja Yaswanth</h3>
+              <p class="founder-role-sub">ELVORA X • Coimbatore</p>
+            </div>
+          </div>
+
+          <p class="founder-bio">
+            A visual creator passionate about cinematic video editing, creative storytelling, motion graphics and modern digital content.
+          </p>
+
+          <div class="founder-meta">
+            <span>📍 Coimbatore, Tamil Nadu</span>
+            <span>🎬 ELVORA X </span>
+          </div>
+        </div>
+
+        <!-- Vision & Mission Stack -->
+        <div class="vm-stack">
+          <div class="glass-card vm-card tilt-card reveal">
+            <div class="vm-icon">👁️</div>
+            <div>
+              <span class="vm-label">OUR VISION</span>
+              <h3>Building Memorable Visual Identities</h3>
+              <p>
+                To become a creative partner for businesses looking to build a strong and memorable visual identity.
+              </p>
+            </div>
+          </div>
+
+          <div class="glass-card vm-card tilt-card reveal">
+            <div class="vm-icon">🎯</div>
+            <div>
+              <span class="vm-label">OUR MISSION</span>
+              <h3>Innovation, Quality &amp; Consistency</h3>
+              <p>
+                To deliver creative, engaging and meaningful visual content through innovation, quality and consistency.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Services Section (Each Service has a Photo Slot) -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">02 • WHAT WE DO</span>
+        <h2 class="section-title">OUR SERVICES.</h2>
+        <p class="section-lead">
+          Complete creative production, editing, and social media growth tailored for modern brands.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service 01 -->
+        <div class="glass-card service-card tilt-card reveal">
+          <div class="service-img-wrap">
+            <img src="C:\Users\bablo\OneDrive\Documents\mellow\OneDrive\Pictures\poster\gym\raj\WhatsApp Image 2026-12-07 at 12.38.42 PM.jpeg" 
+            alt="Video Editing" onerror="this.style.display='none'" />
+            <span class="service-num-badge">01</span>
+          </div>
+          <h3>Video Editing</h3>
+          <p>Professional editing, smooth transitions, colour grading, sound design and storytelling.</p>
+        </div>
+
+        <!-- Service 02 -->
+        <div class="glass-card service-card tilt-card reveal">
+          <div class="service-img-wrap">
+            <img src="C:\Users\bablo\OneDrive\Documents\mellow\OneDrive\Pictures\poster\gym\raj\WhatsApp Image 2026-12-07 at 12.38.42 P.jpeg" 
+            alt="Business Promotional Videos" onerror="this.style.display='none'" />
+            <span class="service-num-badge">02</span>
+          </div>
+          <h3>Business Promotional Videos</h3>
+          <p>Creative promotional videos designed to showcase businesses, products and services.</p>
+        </div>
+
+        <!-- Service 03 -->
+        <div class="glass-card service-card tilt-card reveal">
+          <div class="service-img-wrap">
+            <img src="C:\Users\bablo\OneDrive\Documents\mellow\OneDrive\Pictures\poster\gym\raj\WhatsApp Image 2026-12-07 at 12.38.42.jpeg" alt="Reels & Shorts" onerror="this.style.display='none'" />
+            <span class="service-num-badge">03</span>
+          </div>
+          <h3>Reels &amp; Shorts</h3>
+          <p>Engaging short-form content for Instagram Reels and YouTube Shorts.</p>
+        </div>
+
+        <!-- Service 04 -->
+        <div class="glass-card service-card tilt-card reveal">
+          <div class="service-img-wrap">
+            <img src="C:\Users\bablo\OneDrive\Documents\mellow\OneDrive\Pictures\poster\gym\raj\WhatsApp Image 2026-12-07 at 12.38..jpeg" alt="Brand Promotion" onerror="this.style.display='none'" />
+            <span class="service-num-badge">04</span>
+          </div>
+          <h3>Brand Promotion</h3>
+          <p>Visual campaigns and creative promotional content to communicate brand identity.</p>
+        </div>
+
+        <!-- Service 05 -->
+        <div class="glass-card service-card tilt-card reveal">
+          <div class="service-img-wrap">
+            <img src="C:\Users\bablo\OneDrive\Documents\mellow\OneDrive\Pictures\poster\gym\raj\WhatsApp Image 2026-12-07 at 12.38.jpeg" alt="Event Coverage" onerror="this.style.display='none'" />
+            <span class="service-num-badge">05</span>
+          </div>
+          <h3>Event Coverage</h3>
+          <p>Capturing special moments, celebrations, business events and functions.</p>
+        </div>
+
+        <!-- Service 06 -->
+        <div class="glass-card service-card tilt-card reveal">
+          <div class="service-img-wrap">
+            <img src="C:\Users\bablo\OneDrive\Documents\mellow\OneDrive\Pictures\poster\gym\raj\WhatsApp Image 2026-12-07 at 12..jpeg" alt="Social Media Management" onerror="this.style.display='none'" />
+            <span class="service-num-badge">06</span>
+          </div>
+          <h3>Social Media Management</h3>
+          <p>Content planning, creative posting and maintaining a consistent brand presence.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visual Portfolio / Work Gallery (Add Your Project Photos Here) -->
+  <section id="portfolio" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">03 • SELECTED WORKS</span>
+        <h2 class="section-title">VISUAL PORTFOLIO.</h2>
+        <p class="section-lead">
+          Showcase your best reels, brand shoots, event stills, and commercial edits by linking your project images below.
+        </p>
+      </div>
+
+      <div class="glass-card work-card tilt-card reveal">
+        <div class="work-thumb">
+      
+          <video
+            src="C:\Users\bablo\OneDrive\Documents\mellow\OneDrive\Pictures\poster\gym\raj\IMG_2469.MP4"
+            autoplay
+            muted
+            loop
+            playsinline
+            controls
+          ></video>
+      
+        </div>
+      
+        <div class="work-meta">
+          <span class="work-cat">COMMERCIAL EDIT</span>
+        </div>
+      </div>
+          
+      <div class="glass-card work-card tilt-card reveal">
+        <div class="work-thumb">
+      
+          <video
+            src="C:\Users\bablo\OneDrive\Documents\mellow\OneDrive\Pictures\poster\gym\raj\IMG_246.MP4"
+            autoplay
+            muted
+            loop
+            playsinline
+            controls
+          ></video>
+      
+        </div>
+        
+          <div class="work-meta">
+            <span class="work-cat">REELS &amp; SHORTS</span>
+         
+          </div>
+        </div>
+
+        <div class="glass-card work-card tilt-card reveal">
+          <div class="work-thumb">
+        
+            <video
+              src="C:\Users\bablo\OneDrive\Documents\mellow\OneDrive\Pictures\poster\gym\raj\IMG_2465.MP4"
+              autoplay
+              muted
+              loop
+              playsinline
+              controls
+            ></video>
+        
+          </div>
+          <div class="work-meta">
+            <span class="work-cat">EVENT COVERAGE</span>
+            <h3>Corporate &amp; Live Events</h3
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Creative Process Section -->
+  <section id="process" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">04 • WORKFLOW</span>
+        <h2 class="section-title">FROM IDEA TO FINAL FRAME.</h2>
+        <p class="section-lead">
+          "Our creative process keeps every project simple, organised and professional."
+        </p>
+      </div>
+
+      <div class="process-grid">
+        <div class="glass-card process-card tilt-card reveal">
+          <div class="step-badge">01</div>
+          <h3>Client Enquiry</h3>
+          <p>Understanding your requirements and project goals.</p>
+        </div>
+
+        <div class="glass-card process-card tilt-card reveal">
+          <div class="step-badge">02</div>
+          <h3>Discussion &amp; Planning</h3>
+          <p>Discussing ideas, creative direction and expectations.</p>
+        </div>
+
+        <div class="glass-card process-card tilt-card reveal">
+          <div class="step-badge">03</div>
+          <h3>Concept &amp; Production</h3>
+          <p>Planning and capturing the required visuals.</p>
+        </div>
+
+        <div class="glass-card process-card tilt-card reveal">
+          <div class="step-badge">04</div>
+          <h3>Editing &amp; Creation</h3>
+          <p>Turning raw footage into polished visual content.</p>
+        </div>
+
+        <div class="glass-card process-card tilt-card reveal">
+          <div class="step-badge">05</div>
+          <h3>Review &amp; Refinement</h3>
+          <p>Sharing previews and completing agreed revisions.</p>
+        </div>
+
+        <div class="glass-card process-card tilt-card reveal">
+          <div class="step-badge">06</div>
+          <h3>Final Delivery</h3>
+          <p>Delivering approved content in the required formats.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Packages & Pricing Section -->
+  <section id="packages" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">05 • PACKAGES &amp; PRICING</span>
+        <h2 class="section-title">CREATIVE PACKAGES.</h2>
+        <p class="section-lead">
+          "Flexible creative solutions for businesses of every size."
+        </p>
+      </div>
+
+      <!-- Monthly Packages -->
+      <div class="pricing-grid">
+        <!-- ELVORA START -->
+        <div class="glass-card pricing-card tilt-card reveal">
+          <span class="plan-pill starter">STARTER PLAN</span>
+          <h3 class="plan-name">ELVORA START</h3>
+          <div class="plan-price">
+            <span class="price-main">₹2,999</span>
+            <span class="price-old">₹3,499</span>
+            <span class="price-period">/ month</span>
+          </div>
+          <p class="plan-desc">Perfect for small businesses starting their social media journey.</p>
+          <div class="plan-divider"></div>
+          <p class="plan-list-title">What's included</p>
+          <ul class="plan-features">
+            <li>5 Reels per month</li>
+            <li>4 Creative Instagram Posts</li>
+            <li>Caption Writing</li>
+            <li>Hashtag Research</li>
+            <li>Content Ideas</li>
+            <li>Basic Content Planning</li>
+            <li>1 Revision per content</li>
+          </ul>
+          <p class="plan-best"><strong>Best for:</strong> Small shops, startups and local businesses.</p>
+          <a href="#contact" class="btn btn-glass select-pkg-btn" data-package="ELVORA START (₹2,999/mo)">Choose Start</a>
+        </div>
+
+        <!-- ELVORA GROW -->
+        <div class="glass-card pricing-card featured tilt-card reveal">
+          <span class="plan-pill popular">MOST POPULAR</span>
+          <h3 class="plan-name">ELVORA X GROW</h3>
+          <div class="plan-price">
+            <span class="price-main">₹4,999</span>
+            <span class="price-old">₹5,599</span>
+            <span class="price-period">/ month</span>
+          </div>
+          <p class="plan-desc">For businesses looking to build a stronger online presence.</p>
+          <div class="plan-divider"></div>
+          <p class="plan-list-title">Everything in START, plus:</p>
+          <ul class="plan-features">
+            <li>8 Reels per month</li>
+            <li>6 Creative Instagram Posts</li>
+            <li>8 Instagram Story Designs</li>
+            <li>Monthly Content Calendar</li>
+            <li>Instagram Profile Optimization</li>
+            <li>Trending Audio Suggestions</li>
+            <li>Posting &amp; Scheduling</li>
+            <li>Monthly Performance Report</li>
+            <li>1 Revision per content</li>
+          </ul>
+          <p class="plan-best"><strong>Best for:</strong> Restaurants, gyms, boutiques and growing brands.</p>
+          <a href="#contact" class="btn btn-primary select-pkg-btn" data-package="ELVORA GROW (₹4,999/mo)">Choose Grow</a>
+        </div>
+
+        <!-- ELVORA ELITE -->
+        <div class="glass-card pricing-card tilt-card reveal">
+          <span class="plan-pill premium">PREMIUM PLAN</span>
+          <h3 class="plan-name">ELVORA X ELITE</h3>
+          <div class="plan-price">
+            <span class="price-main">₹7,899</span>
+            <span class="price-old">₹8,499</span>
+            <span class="price-period">/ month</span>
+          </div>
+          <p class="plan-desc">Complete social media content and management support.</p>
+          <div class="plan-divider"></div>
+          <p class="plan-list-title">Everything in GROW, plus:</p>
+          <ul class="plan-features">
+            <li>10 Premium Reels per month</li>
+            <li>8 Creative Instagram Posts</li>
+            <li>12 Instagram Story Designs</li>
+            <li>Full Instagram Account Management</li>
+            <li>Monthly Content Strategy</li>
+            <li>Competitor Content Research</li>
+            <li>Meta Ads Campaign Setup &amp; Management</li>
+            <li>Monthly Insights &amp; Analytics Report</li>
+            <li>Priority Client Support</li>
+            <li>1 Revision per content</li>
+          </ul>
+          <p class="plan-best"><strong>Best for:</strong> Established businesses and brands wanting consistent digital growth.</p>
+          <a href="#contact" class="btn btn-glass select-pkg-btn" data-package="ELVORA ELITE (₹7,899/mo)">Choose Elite</a>
+        </div>
+      </div>
+
+      <!-- Custom / Tier Overview & Quote CTA -->
+      <div class="glass-card custom-box reveal">
+        <div class="custom-box-header">
+          <div>
+            <span class="section-tag">CUSTOM &amp; PROJECT PACKAGES</span>
+            <h3>Need a Custom Production Package?</h3>
+            <p>Tailored around your exact number of videos, shooting duration, editing type, revisions, delivery timeline, and pricing.</p>
+          </div>
+          <a href="#contact" class="btn btn-primary select-pkg-btn" data-package="Custom Project Quote">Request a Quote</a>
+        </div>
+
+        <div class="tier-table-wrap">
+          <table class="tier-table">
+            <thead>
+              <tr>
+                <th>Package</th>
+                <th>Ideal For</th>
+                <th>Scope Parameters</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Starter</strong></td>
+                <td>Small businesses</td>
+                <td>Essential reels, posts &amp; basic planning</td>
+              </tr>
+              <tr>
+                <td><strong>Growth</strong></td>
+                <td>Growing brands</td>
+                <td>Expanded reels, stories, scheduling &amp; reports</td>
+              </tr>
+              <tr>
+                <td><strong>Signature / Elite</strong></td>
+                <td>Premium content needs</td>
+                <td>Full account management, strategy &amp; Meta Ads</td>
+              </tr>
+              <tr>
+                <td><strong>Custom</strong></td>
+                <td>Special requirements</td>
+                <td>Custom videos, shoot duration, editing style &amp; timeline</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Elvora House -->
+  <section id="why-us" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">06 • WHY CHOOSE ELVORA X HOUSE?</span>
+        <h2 class="section-title">MORE THAN JUST VISUALS.</h2>
+      </div>
+
+      <div class="why-grid">
+        <div class="glass-card why-card tilt-card reveal">
+          <span class="why-check">✦</span>
+          <h3>Creative-first approach</h3>
+          <p>Original concepts built around your brand story rather than generic templates.</p>
+        </div>
+
+        <div class="glass-card why-card tilt-card reveal">
+          <span class="why-check">✦</span>
+          <h3>Attention to detail</h3>
+          <p>Precision framing, clean cuts, colour balance, and crisp audio design in every frame.</p>
+        </div>
+
+        <div class="glass-card why-card tilt-card reveal">
+          <span class="why-check">✦</span>
+          <h3>Modern editing styles</h3>
+          <p>Contemporary pacing, motion graphics, and transitions engineered for high retention.</p>
+        </div>
+
+        <div class="glass-card why-card tilt-card reveal">
+          <span class="why-check">✦</span>
+          <h3>Client-focused communication</h3>
+          <p>Transparent updates and clear alignment from initial enquiry through final delivery.</p>
+        </div>
+
+        <div class="glass-card why-card tilt-card reveal">
+          <span class="why-check">✦</span>
+          <h3>Custom creative solutions</h3>
+          <p>Flexible production workflows adapted to your industry, audience, and campaign goals.</p>
+        </div>
+
+        <div class="glass-card why-card tilt-card reveal">
+          <span class="why-check">✦</span>
+          <h3>Quality-focused delivery</h3>
+          <p>Consistent, reliable turnaround with platform-ready exports for every deliverable.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Terms & Conditions Section -->
+  <section id="terms" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">07 • CLIENT AGREEMENT</span>
+        <h2 class="section-title">TERMS &amp; CONDITIONS.</h2>
+        <p class="section-lead">ELVORA X – Client Agreement</p>
+      </div>
+
+      <div class="glass-card terms-card reveal">
+        <ol class="terms-list">
+          <li>All video shooting and editing will be handled by ELVORA X .</li>
+          <li>Clients are not required to shoot or provide video footage.</li>
+          <li>Shoot dates and timings will be mutually scheduled between ELVORA X and the client.</li>
+          <li>Clients must provide the required products, location access and staff/models for the shoot.</li>
+          <li>Any additional production requirements outside the selected package may incur extra charges.</li>
+          <li>Meta Ads advertising budget is separate and must be paid by the client.</li>
+          <li>Monthly deliverables are limited to the selected package.</li>
+          <li>Revisions are subject to the limits specified in the selected package.</li>
+          <li>Delays in providing products, location access or staff/models may affect the delivery schedule.</li>
+          <li>Monthly package payment must be completed before the service period begins.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Us Section -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <span class="section-tag">08 • CONTACT US</span>
+          <h2 class="section-title">LET'S CREATE SOMETHING AMAZING.</h2>
+          <p class="contact-quote">
+            "Have an idea? Let's bring it to life. Tell us about your project and let's create something worth remembering."
+          </p>
+
+          <div class="contact-details">
+            <div class="detail-item">
+              <span class="detail-label">Business</span>
+              <span class="detail-value">ELVORA X </span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Founder</span>
+              <span class="detail-value">Raja Yaswanth</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Location</span>
+              <span class="detail-value">Coimbatore, Tamil Nadu</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Instagram</span>
+              <span class="detail-value placeholder-text">_elavora_x</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">WhatsApp</span>
+              <span class="detail-value placeholder-text">9042427826</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Email</span>
+              <span class="detail-value placeholder-text">elvorahouse11@gmail.com</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card form-card reveal">
+          <h3>Project Enquiry Form</h3>
+          <form id="enquiry-form">
+            <div class="form-group">
+              <label for="yourName">Your Name *</label>
+              <input type="text" id="yourName" name="yourName" placeholder="Enter your full name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="businessName">Business Name *</label>
+              <input type="text" id="businessName" name="businessName" placeholder="Enter your brand or business name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="requiredService">Required Service *</label>
+              <select id="requiredService" name="requiredService" required>
+                <option value="" disabled selected>Select a service or package</option>
+                <option value="Video Editing">01. Video Editing</option>
+                <option value="Business Promotional Videos">02. Business Promotional Videos</option>
+                <option value="Reels & Shorts">03. Reels &amp; Shorts</option>
+                <option value="Brand Promotion">04. Brand Promotion</option>
+                <option value="Event Coverage">05. Event Coverage</option>
+                <option value="Social Media Management">06. Social Media Management</option>
+                <option value="ELVORA START (₹2,999/mo)">Package: ELVORA START (₹2,999/mo)</option>
+                <option value="ELVORA GROW (₹4,999/mo)">Package: ELVORA GROW (₹4,999/mo)</option>
+                <option value="ELVORA ELITE (₹7,899/mo)">Package: ELVORA ELITE (₹7,899/mo)</option>
+                <option value="Custom Project Quote">Custom Project / Request a Quote</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="projectBudget">Project Budget *</label>
+              <select id="projectBudget" name="projectBudget" required>
+                <option value="" disabled selected>Select estimated budget</option>
+                <option value="₹2,999 / month (Starter)">₹2,999 / month (Starter)</option>
+                <option value="₹4,999 / month (Grow)">₹4,999 / month (Grow)</option>
+                <option value="₹7,899 / month (Elite)">₹7,899 / month (Elite)</option>
+                <option value="₹10,000 - ₹25,000 (Custom Production)">₹10,000 – ₹25,000 (Custom Production)</option>
+                <option value="₹25,000+ (Brand Campaign)">₹25,000+ (Brand Campaign)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="projectDetails">Project Details</label>
+              <textarea id="projectDetails" name="projectDetails" rows="4" placeholder="Tell us about your vision, number of videos, shoot requirements, or timeline..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Send Project Enquiry</button>
+            <p class="form-status" id="form-status"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="#hero" class="brand-logo">
+          <span class="logo-dot"></span>
+          ELVORA X<span></span>
+        </a>
+        <p class="footer-copy">Founded by Raja Yaswanth • Coimbatore, Tamil Nadu</p>
+      </div>
+      <p class="footer-right">© <span id="year"></span> ELVORA X . All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Three.js CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
